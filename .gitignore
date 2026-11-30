@@ -1,0 +1,15 @@
+﻿.vs/
+x64/
+Debug/
+Release/
+*.user
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.log
+
+tests/bin/
+tests/work/
+tests/original-hashes.json
+output/
